@@ -1,0 +1,47 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "crimson-abyss",
+  "name": "Морвен // Багровый Абисс",
+  "isDark": true,
+  "useGradientAccent": true,
+  "useGradientHighlight": true,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 135,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#ef4444",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#881337",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#0e0608",
+    "bgSecondary": "#170a0e",
+    "bgElevated": "#220e15",
+    "bgHover": "#30131d",
+    "textNormal": "#fecdd3",
+    "textMuted": "#fda4af",
+    "textFaint": "#881337",
+    "accent": "#ef4444",
+    "accentGradient": "linear-gradient(135deg, #ef4444 0%, #881337 100%)",
+    "tagColor": "#fb7185",
+    "borderSubtle": "#2e0f1b",
+    "highlights": {
+      "yellow": "rgba(250, 204, 21, 0.35)",
+      "cyan": "rgba(34, 211, 238, 0.35)",
+      "green": "rgba(74, 222, 128, 0.35)",
+      "purple": "rgba(192, 132, 252, 0.35)",
+      "red": "rgba(239, 68, 68, 0.45)",
+      "blue": "rgba(96, 165, 250, 0.35)"
+    }
+  }
+}

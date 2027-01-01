@@ -1,0 +1,48 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "persimmon-slate",
+  "name": "Оливер // Persimmon & Slate",
+  "isDark": false,
+  "useGradientAccent": true,
+  "useGradientHighlight": true,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 135,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#ea580c",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#0284c7",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#eef0f2",
+    "bgSecondary": "#e2e6ea",
+    "bgElevated": "#f7f8fa",
+    "bgHover": "#d4dbe0",
+    "textNormal": "#1a232b",
+    "textMuted": "#4c5b69",
+    "textFaint": "#8796a3",
+    "accent": "#ea580c",
+    "tagColor": "#0284c7",
+    "borderSubtle": "#cad2d9",
+    "highlights": {
+      "yellow": "rgba(234, 179, 8, 0.34)",
+      "cyan": "rgba(13, 148, 136, 0.32)",
+      "green": "rgba(101, 163, 13, 0.32)",
+      "purple": "rgba(147, 51, 234, 0.30)",
+      "red": "rgba(225, 29, 72, 0.32)",
+      "blue": "rgba(37, 99, 235, 0.30)"
+    },
+    "accentGradient": "linear-gradient(135deg, #ea580c 0%, #0284c7 100%)"
+  },
+  "exportedAt": "2026-11-17T20:08:06.000Z"
+}

@@ -1,0 +1,52 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "synthwave-84",
+  "name": "Рокси // Synthwave '84",
+  "isDark": true,
+  "useGradientAccent": true,
+  "useGradientHighlight": true,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 135,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#ff7edb",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#fe4450",
+        "position": 50
+      },
+      {
+        "id": "3",
+        "color": "#fede5d",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#262335",
+    "bgSecondary": "#1f1d2b",
+    "bgElevated": "#342f47",
+    "bgHover": "#413a59",
+    "textNormal": "#f92aad",
+    "textMuted": "#b6b1cc",
+    "textFaint": "#614d85",
+    "accent": "#ff7edb",
+    "accentGradient": "linear-gradient(135deg, #ff7edb 0%, #fe4450 50%, #fede5d 100%)",
+    "tagColor": "#fede5d",
+    "borderSubtle": "#3d3553",
+    "highlights": {
+      "yellow": "rgba(254, 222, 93, 0.4)",
+      "cyan": "rgba(54, 249, 246, 0.4)",
+      "green": "rgba(114, 241, 184, 0.4)",
+      "purple": "rgba(254, 68, 80, 0.4)",
+      "red": "rgba(254, 68, 80, 0.4)",
+      "blue": "rgba(44, 182, 247, 0.4)"
+    }
+  }
+}

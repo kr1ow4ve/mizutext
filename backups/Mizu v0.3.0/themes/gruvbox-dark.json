@@ -1,0 +1,47 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "gruvbox-dark",
+  "name": "Брам // Gruvbox Dark",
+  "isDark": true,
+  "useGradientAccent": true,
+  "useGradientHighlight": false,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 135,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#fabd2f",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#fe8019",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#1d2021",
+    "bgSecondary": "#282828",
+    "bgElevated": "#32302f",
+    "bgHover": "#3c3836",
+    "textNormal": "#ebdbb2",
+    "textMuted": "#a89984",
+    "textFaint": "#7c6f64",
+    "accent": "#fabd2f",
+    "accentGradient": "linear-gradient(135deg, #fabd2f 0%, #fe8019 100%)",
+    "tagColor": "#d3869b",
+    "borderSubtle": "#3c3836",
+    "highlights": {
+      "yellow": "rgba(250, 189, 47, 0.35)",
+      "cyan": "rgba(142, 192, 124, 0.35)",
+      "green": "rgba(184, 187, 38, 0.35)",
+      "purple": "rgba(211, 134, 155, 0.35)",
+      "red": "rgba(251, 73, 52, 0.35)",
+      "blue": "rgba(131, 165, 152, 0.35)"
+    }
+  }
+}

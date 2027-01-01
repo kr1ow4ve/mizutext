@@ -1,0 +1,48 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "nordic-aurora",
+  "name": "Фрейя // Nordic Aurora",
+  "isDark": true,
+  "useGradientAccent": true,
+  "useGradientHighlight": true,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 135,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#00f5d4",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#7b2cbf",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#0b131f",
+    "bgSecondary": "#111b2b",
+    "bgElevated": "#18253a",
+    "bgHover": "#20324d",
+    "textNormal": "#e0fbfc",
+    "textMuted": "#98c1d9",
+    "textFaint": "#506d85",
+    "accent": "#00f5d4",
+    "accentGradient": "linear-gradient(135deg, #00f5d4 0%, #7b2cbf 100%)",
+    "tagColor": "#f72585",
+    "borderSubtle": "#1d2e45",
+    "highlights": {
+      "yellow": "rgba(255, 209, 102, 0.4)",
+      "cyan": "rgba(0, 245, 212, 0.4)",
+      "green": "rgba(6, 214, 160, 0.4)",
+      "purple": "rgba(123, 44, 191, 0.4)",
+      "red": "rgba(247, 37, 133, 0.4)",
+      "blue": "rgba(67, 97, 238, 0.4)"
+    }
+  },
+  "exportedAt": "2026-11-17T19:29:03.208Z"
+}

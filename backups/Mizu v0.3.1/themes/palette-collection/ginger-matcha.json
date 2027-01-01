@@ -1,0 +1,48 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "ginger-matcha",
+  "name": "Хана // Ginger & Matcha Latte",
+  "isDark": false,
+  "useGradientAccent": true,
+  "useGradientHighlight": true,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 120,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#f59e0b",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#16a34a",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#f2f4e8",
+    "bgSecondary": "#e5e9d5",
+    "bgElevated": "#f9faf3",
+    "bgHover": "#d8dec4",
+    "textNormal": "#1f261b",
+    "textMuted": "#525e4b",
+    "textFaint": "#8b9684",
+    "accent": "#d97706",
+    "tagColor": "#16a34a",
+    "borderSubtle": "#ccd4b8",
+    "highlights": {
+      "yellow": "rgba(234, 179, 8, 0.34)",
+      "cyan": "rgba(13, 148, 136, 0.32)",
+      "green": "rgba(101, 163, 13, 0.32)",
+      "purple": "rgba(147, 51, 234, 0.30)",
+      "red": "rgba(225, 29, 72, 0.32)",
+      "blue": "rgba(37, 99, 235, 0.30)"
+    },
+    "accentGradient": "linear-gradient(120deg, #f59e0b 0%, #16a34a 100%)"
+  },
+  "exportedAt": "2026-11-17T20:08:06.000Z"
+}

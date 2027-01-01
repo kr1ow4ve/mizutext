@@ -1,0 +1,48 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "pomegranate-mint",
+  "name": "Лейла // Pomegranate & Mint",
+  "isDark": false,
+  "useGradientAccent": true,
+  "useGradientHighlight": true,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 135,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#e11d48",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#059669",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#eff5f2",
+    "bgSecondary": "#e2ece7",
+    "bgElevated": "#f7fbf9",
+    "bgHover": "#d2e0d9",
+    "textNormal": "#1c2622",
+    "textMuted": "#4c5e57",
+    "textFaint": "#859991",
+    "accent": "#be123c",
+    "tagColor": "#059669",
+    "borderSubtle": "#c5d6ce",
+    "highlights": {
+      "yellow": "rgba(234, 179, 8, 0.34)",
+      "cyan": "rgba(13, 148, 136, 0.32)",
+      "green": "rgba(101, 163, 13, 0.32)",
+      "purple": "rgba(147, 51, 234, 0.30)",
+      "red": "rgba(225, 29, 72, 0.32)",
+      "blue": "rgba(37, 99, 235, 0.30)"
+    },
+    "accentGradient": "linear-gradient(135deg, #e11d48 0%, #059669 100%)"
+  },
+  "exportedAt": "2026-11-17T20:08:06.000Z"
+}

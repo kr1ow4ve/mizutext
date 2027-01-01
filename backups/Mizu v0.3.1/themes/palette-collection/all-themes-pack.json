@@ -1,0 +1,679 @@
+{
+  "mizu_theme_pack_version": "1.0",
+  "count": 14,
+  "themes": [
+    {
+      "mizu_theme_version": "1.0",
+      "id": "autumn-maple",
+      "name": "Акира // Autumn Maple",
+      "isDark": true,
+      "useGradientAccent": true,
+      "useGradientHighlight": true,
+      "gradientConfig": {
+        "type": "linear",
+        "angle": 135,
+        "radialShape": "ellipse",
+        "radialPosition": "center",
+        "stops": [
+          {
+            "id": "1",
+            "color": "#e63946",
+            "position": 0
+          },
+          {
+            "id": "2",
+            "color": "#f4a261",
+            "position": 100
+          }
+        ]
+      },
+      "colors": {
+        "bgPrimary": "#17110e",
+        "bgSecondary": "#211814",
+        "bgElevated": "#2d211b",
+        "bgHover": "#3e2e26",
+        "textNormal": "#faedcd",
+        "textMuted": "#d4a373",
+        "textFaint": "#78533d",
+        "accent": "#e63946",
+        "accentGradient": "linear-gradient(135deg, #e63946 0%, #f4a261 100%)",
+        "tagColor": "#e76f51",
+        "borderSubtle": "#362720",
+        "highlights": {
+          "yellow": "rgba(244, 162, 97, 0.4)",
+          "cyan": "rgba(42, 157, 143, 0.35)",
+          "green": "rgba(42, 157, 143, 0.35)",
+          "purple": "rgba(180, 120, 160, 0.35)",
+          "red": "rgba(230, 57, 70, 0.45)",
+          "blue": "rgba(69, 123, 157, 0.35)"
+        }
+      },
+      "exportedAt": "2026-11-17T19:29:03.248Z"
+    },
+    {
+      "mizu_theme_version": "1.0",
+      "id": "coffee-espresso",
+      "name": "Бруно // Coffee Espresso",
+      "isDark": true,
+      "useGradientAccent": true,
+      "useGradientHighlight": false,
+      "gradientConfig": {
+        "type": "linear",
+        "angle": 135,
+        "radialShape": "ellipse",
+        "radialPosition": "center",
+        "stops": [
+          {
+            "id": "1",
+            "color": "#d4a373",
+            "position": 0
+          },
+          {
+            "id": "2",
+            "color": "#bc6c25",
+            "position": 100
+          }
+        ]
+      },
+      "colors": {
+        "bgPrimary": "#1a1412",
+        "bgSecondary": "#241c19",
+        "bgElevated": "#302622",
+        "bgHover": "#40332d",
+        "textNormal": "#fefae0",
+        "textMuted": "#dda15e",
+        "textFaint": "#6c4a38",
+        "accent": "#d4a373",
+        "accentGradient": "linear-gradient(135deg, #d4a373 0%, #bc6c25 100%)",
+        "tagColor": "#bc6c25",
+        "borderSubtle": "#3b2c27",
+        "highlights": {
+          "yellow": "rgba(221, 161, 94, 0.4)",
+          "cyan": "rgba(164, 195, 178, 0.35)",
+          "green": "rgba(107, 144, 128, 0.35)",
+          "purple": "rgba(199, 148, 172, 0.35)",
+          "red": "rgba(203, 109, 81, 0.4)",
+          "blue": "rgba(142, 168, 187, 0.35)"
+        }
+      },
+      "exportedAt": "2026-11-17T19:29:03.235Z"
+    },
+    {
+      "mizu_theme_version": "1.0",
+      "id": "cyber-sunset",
+      "name": "Зои // Cyber Sunset",
+      "isDark": true,
+      "useGradientAccent": true,
+      "useGradientHighlight": true,
+      "gradientConfig": {
+        "type": "linear",
+        "angle": 135,
+        "radialShape": "ellipse",
+        "radialPosition": "center",
+        "stops": [
+          {
+            "id": "1",
+            "color": "#ff5e62",
+            "position": 0
+          },
+          {
+            "id": "2",
+            "color": "#ff9966",
+            "position": 100
+          }
+        ]
+      },
+      "colors": {
+        "bgPrimary": "#140c1e",
+        "bgSecondary": "#1c122a",
+        "bgElevated": "#261939",
+        "bgHover": "#34234e",
+        "textNormal": "#fde8ef",
+        "textMuted": "#c49bc4",
+        "textFaint": "#6e4f7a",
+        "accent": "#ff5e62",
+        "accentGradient": "linear-gradient(135deg, #ff5e62 0%, #ff9966 100%)",
+        "tagColor": "#ff9966",
+        "borderSubtle": "#2c1c42",
+        "highlights": {
+          "yellow": "rgba(255, 214, 102, 0.4)",
+          "cyan": "rgba(102, 217, 239, 0.35)",
+          "green": "rgba(166, 226, 46, 0.35)",
+          "purple": "rgba(174, 129, 255, 0.4)",
+          "red": "rgba(255, 94, 98, 0.45)",
+          "blue": "rgba(102, 187, 255, 0.35)"
+        }
+      },
+      "exportedAt": "2026-11-17T19:29:03.230Z"
+    },
+    {
+      "mizu_theme_version": "1.0",
+      "id": "deep-space",
+      "name": "Орион // Deep Space",
+      "isDark": true,
+      "useGradientAccent": true,
+      "useGradientHighlight": true,
+      "gradientConfig": {
+        "type": "linear",
+        "angle": 135,
+        "radialShape": "ellipse",
+        "radialPosition": "center",
+        "stops": [
+          {
+            "id": "1",
+            "color": "#66fcf1",
+            "position": 0
+          },
+          {
+            "id": "2",
+            "color": "#45a29e",
+            "position": 100
+          }
+        ]
+      },
+      "colors": {
+        "bgPrimary": "#0b0c10",
+        "bgSecondary": "#141821",
+        "bgElevated": "#1f2833",
+        "bgHover": "#2a3746",
+        "textNormal": "#c5c6c7",
+        "textMuted": "#9aa0a6",
+        "textFaint": "#4f5d73",
+        "accent": "#66fcf1",
+        "accentGradient": "linear-gradient(135deg, #66fcf1 0%, #45a29e 100%)",
+        "tagColor": "#45a29e",
+        "borderSubtle": "#1f2833",
+        "highlights": {
+          "yellow": "rgba(255, 230, 109, 0.4)",
+          "cyan": "rgba(102, 252, 241, 0.4)",
+          "green": "rgba(87, 242, 135, 0.35)",
+          "purple": "rgba(197, 108, 240, 0.4)",
+          "red": "rgba(255, 77, 77, 0.4)",
+          "blue": "rgba(69, 162, 158, 0.4)"
+        }
+      },
+      "exportedAt": "2026-11-17T19:29:03.234Z"
+    },
+    {
+      "mizu_theme_version": "1.0",
+      "id": "graphite-monolith",
+      "name": "Грей // Graphite Monolith",
+      "isDark": true,
+      "useGradientAccent": false,
+      "useGradientHighlight": false,
+      "gradientConfig": {
+        "type": "linear",
+        "angle": 135,
+        "radialShape": "ellipse",
+        "radialPosition": "center",
+        "stops": [
+          {
+            "id": "1",
+            "color": "#94a3b8",
+            "position": 0
+          },
+          {
+            "id": "2",
+            "color": "#cbd5e1",
+            "position": 100
+          }
+        ]
+      },
+      "colors": {
+        "bgPrimary": "#121316",
+        "bgSecondary": "#191b1f",
+        "bgElevated": "#21242a",
+        "bgHover": "#2b2f37",
+        "textNormal": "#f1f5f9",
+        "textMuted": "#94a3b8",
+        "textFaint": "#64748b",
+        "accent": "#cbd5e1",
+        "accentGradient": "linear-gradient(135deg, #cbd5e1 0%, #94a3b8 100%)",
+        "tagColor": "#e2e8f0",
+        "borderSubtle": "#282c34",
+        "highlights": {
+          "yellow": "rgba(250, 204, 21, 0.35)",
+          "cyan": "rgba(56, 189, 248, 0.35)",
+          "green": "rgba(74, 222, 128, 0.35)",
+          "purple": "rgba(192, 132, 252, 0.35)",
+          "red": "rgba(248, 113, 113, 0.35)",
+          "blue": "rgba(96, 165, 250, 0.35)"
+        }
+      },
+      "exportedAt": "2026-11-17T19:29:03.247Z"
+    },
+    {
+      "mizu_theme_version": "1.0",
+      "id": "lavender-haze",
+      "name": "Виола // Lavender Haze",
+      "isDark": true,
+      "useGradientAccent": true,
+      "useGradientHighlight": true,
+      "gradientConfig": {
+        "type": "linear",
+        "angle": 135,
+        "radialShape": "ellipse",
+        "radialPosition": "center",
+        "stops": [
+          {
+            "id": "1",
+            "color": "#b8a9c9",
+            "position": 0
+          },
+          {
+            "id": "2",
+            "color": "#967adc",
+            "position": 100
+          }
+        ]
+      },
+      "colors": {
+        "bgPrimary": "#181622",
+        "bgSecondary": "#211e30",
+        "bgElevated": "#2b273d",
+        "bgHover": "#383350",
+        "textNormal": "#e8e4f3",
+        "textMuted": "#a8a0c2",
+        "textFaint": "#655e80",
+        "accent": "#967adc",
+        "accentGradient": "linear-gradient(135deg, #b8a9c9 0%, #967adc 100%)",
+        "tagColor": "#d6a2e8",
+        "borderSubtle": "#322d47",
+        "highlights": {
+          "yellow": "rgba(255, 230, 109, 0.35)",
+          "cyan": "rgba(130, 204, 221, 0.35)",
+          "green": "rgba(120, 224, 143, 0.35)",
+          "purple": "rgba(150, 122, 220, 0.4)",
+          "red": "rgba(235, 94, 85, 0.35)",
+          "blue": "rgba(110, 142, 251, 0.35)"
+        }
+      },
+      "exportedAt": "2026-11-17T19:29:03.237Z"
+    },
+    {
+      "mizu_theme_version": "1.0",
+      "id": "midnight-amber",
+      "name": "Эзра // Midnight Amber",
+      "isDark": true,
+      "useGradientAccent": true,
+      "useGradientHighlight": false,
+      "gradientConfig": {
+        "type": "linear",
+        "angle": 135,
+        "radialShape": "ellipse",
+        "radialPosition": "center",
+        "stops": [
+          {
+            "id": "1",
+            "color": "#f59e0b",
+            "position": 0
+          },
+          {
+            "id": "2",
+            "color": "#d97706",
+            "position": 100
+          }
+        ]
+      },
+      "colors": {
+        "bgPrimary": "#120f0d",
+        "bgSecondary": "#1a1613",
+        "bgElevated": "#241f1b",
+        "bgHover": "#332b25",
+        "textNormal": "#fef3c7",
+        "textMuted": "#d97706",
+        "textFaint": "#78350f",
+        "accent": "#f59e0b",
+        "accentGradient": "linear-gradient(135deg, #f59e0b 0%, #d97706 100%)",
+        "tagColor": "#fbbf24",
+        "borderSubtle": "#2d241e",
+        "highlights": {
+          "yellow": "rgba(245, 158, 11, 0.4)",
+          "cyan": "rgba(56, 189, 248, 0.35)",
+          "green": "rgba(74, 222, 128, 0.35)",
+          "purple": "rgba(192, 132, 252, 0.35)",
+          "red": "rgba(239, 68, 68, 0.4)",
+          "blue": "rgba(96, 165, 250, 0.35)"
+        }
+      },
+      "exportedAt": "2026-11-17T19:29:03.229Z"
+    },
+    {
+      "mizu_theme_version": "1.0",
+      "id": "mint-chip",
+      "name": "Пип // Mint Chip",
+      "isDark": false,
+      "useGradientAccent": true,
+      "useGradientHighlight": false,
+      "gradientConfig": {
+        "type": "linear",
+        "angle": 135,
+        "radialShape": "ellipse",
+        "radialPosition": "center",
+        "stops": [
+          {
+            "id": "1",
+            "color": "#2ec4b6",
+            "position": 0
+          },
+          {
+            "id": "2",
+            "color": "#20a39e",
+            "position": 100
+          }
+        ]
+      },
+      "colors": {
+        "bgPrimary": "#f4faf8",
+        "bgSecondary": "#e4f3ef",
+        "bgElevated": "#ffffff",
+        "bgHover": "#d2ece6",
+        "textNormal": "#1c2826",
+        "textMuted": "#3d6961",
+        "textFaint": "#699990",
+        "accent": "#2ec4b6",
+        "accentGradient": "linear-gradient(135deg, #2ec4b6 0%, #20a39e 100%)",
+        "tagColor": "#ff9f1c",
+        "borderSubtle": "#cee7e1",
+        "highlights": {
+          "yellow": "rgba(255, 159, 28, 0.35)",
+          "cyan": "rgba(46, 196, 182, 0.35)",
+          "green": "rgba(32, 163, 158, 0.35)",
+          "purple": "rgba(180, 150, 220, 0.35)",
+          "red": "rgba(231, 76, 60, 0.35)",
+          "blue": "rgba(74, 144, 226, 0.35)"
+        }
+      },
+      "exportedAt": "2026-11-17T19:29:03.243Z"
+    },
+    {
+      "mizu_theme_version": "1.0",
+      "id": "nordic-aurora",
+      "name": "Фрейя // Nordic Aurora",
+      "isDark": true,
+      "useGradientAccent": true,
+      "useGradientHighlight": true,
+      "gradientConfig": {
+        "type": "linear",
+        "angle": 135,
+        "radialShape": "ellipse",
+        "radialPosition": "center",
+        "stops": [
+          {
+            "id": "1",
+            "color": "#00f5d4",
+            "position": 0
+          },
+          {
+            "id": "2",
+            "color": "#7b2cbf",
+            "position": 100
+          }
+        ]
+      },
+      "colors": {
+        "bgPrimary": "#0b131f",
+        "bgSecondary": "#111b2b",
+        "bgElevated": "#18253a",
+        "bgHover": "#20324d",
+        "textNormal": "#e0fbfc",
+        "textMuted": "#98c1d9",
+        "textFaint": "#506d85",
+        "accent": "#00f5d4",
+        "accentGradient": "linear-gradient(135deg, #00f5d4 0%, #7b2cbf 100%)",
+        "tagColor": "#f72585",
+        "borderSubtle": "#1d2e45",
+        "highlights": {
+          "yellow": "rgba(255, 209, 102, 0.4)",
+          "cyan": "rgba(0, 245, 212, 0.4)",
+          "green": "rgba(6, 214, 160, 0.4)",
+          "purple": "rgba(123, 44, 191, 0.4)",
+          "red": "rgba(247, 37, 133, 0.4)",
+          "blue": "rgba(67, 97, 238, 0.4)"
+        }
+      },
+      "exportedAt": "2026-11-17T19:29:03.208Z"
+    },
+    {
+      "mizu_theme_version": "1.0",
+      "id": "rose-gold",
+      "name": "Аврора // Rose Gold",
+      "isDark": true,
+      "useGradientAccent": true,
+      "useGradientHighlight": false,
+      "gradientConfig": {
+        "type": "linear",
+        "angle": 135,
+        "radialShape": "ellipse",
+        "radialPosition": "center",
+        "stops": [
+          {
+            "id": "1",
+            "color": "#e8b4b8",
+            "position": 0
+          },
+          {
+            "id": "2",
+            "color": "#eed6d3",
+            "position": 100
+          }
+        ]
+      },
+      "colors": {
+        "bgPrimary": "#181517",
+        "bgSecondary": "#211d20",
+        "bgElevated": "#2b262a",
+        "bgHover": "#383237",
+        "textNormal": "#f4edea",
+        "textMuted": "#bfaeab",
+        "textFaint": "#6f5e61",
+        "accent": "#e8b4b8",
+        "accentGradient": "linear-gradient(135deg, #e8b4b8 0%, #eed6d3 100%)",
+        "tagColor": "#e0a96d",
+        "borderSubtle": "#332a30",
+        "highlights": {
+          "yellow": "rgba(240, 206, 160, 0.4)",
+          "cyan": "rgba(160, 220, 230, 0.35)",
+          "green": "rgba(168, 213, 186, 0.35)",
+          "purple": "rgba(216, 180, 216, 0.35)",
+          "red": "rgba(232, 140, 150, 0.4)",
+          "blue": "rgba(170, 195, 230, 0.35)"
+        }
+      },
+      "exportedAt": "2026-11-17T19:29:03.233Z"
+    },
+    {
+      "mizu_theme_version": "1.0",
+      "id": "sakura-blossom",
+      "name": "Мио // Sakura Blossom",
+      "isDark": false,
+      "useGradientAccent": true,
+      "useGradientHighlight": false,
+      "gradientConfig": {
+        "type": "linear",
+        "angle": 135,
+        "radialShape": "ellipse",
+        "radialPosition": "center",
+        "stops": [
+          {
+            "id": "1",
+            "color": "#ff758c",
+            "position": 0
+          },
+          {
+            "id": "2",
+            "color": "#ff7eb3",
+            "position": 100
+          }
+        ]
+      },
+      "colors": {
+        "bgPrimary": "#fff8f9",
+        "bgSecondary": "#faebef",
+        "bgElevated": "#ffffff",
+        "bgHover": "#f5dde3",
+        "textNormal": "#4a2835",
+        "textMuted": "#a35d76",
+        "textFaint": "#c98ca0",
+        "accent": "#ff758c",
+        "accentGradient": "linear-gradient(135deg, #ff758c 0%, #ff7eb3 100%)",
+        "tagColor": "#d64571",
+        "borderSubtle": "#ebd0d9",
+        "highlights": {
+          "yellow": "rgba(255, 210, 130, 0.4)",
+          "cyan": "rgba(140, 215, 235, 0.35)",
+          "green": "rgba(160, 220, 180, 0.35)",
+          "purple": "rgba(220, 160, 230, 0.35)",
+          "red": "rgba(255, 117, 140, 0.4)",
+          "blue": "rgba(150, 185, 240, 0.35)"
+        }
+      },
+      "exportedAt": "2026-11-17T19:29:03.242Z"
+    },
+    {
+      "mizu_theme_version": "1.0",
+      "id": "solar-flare",
+      "name": "Гелиос // Solar Flare",
+      "isDark": true,
+      "useGradientAccent": true,
+      "useGradientHighlight": true,
+      "gradientConfig": {
+        "type": "linear",
+        "angle": 135,
+        "radialShape": "ellipse",
+        "radialPosition": "center",
+        "stops": [
+          {
+            "id": "1",
+            "color": "#ff4b1f",
+            "position": 0
+          },
+          {
+            "id": "2",
+            "color": "#ff9068",
+            "position": 100
+          }
+        ]
+      },
+      "colors": {
+        "bgPrimary": "#140f0c",
+        "bgSecondary": "#1d1612",
+        "bgElevated": "#2a1f1a",
+        "bgHover": "#3b2b24",
+        "textNormal": "#fff1eb",
+        "textMuted": "#f8a585",
+        "textFaint": "#784330",
+        "accent": "#ff4b1f",
+        "accentGradient": "linear-gradient(135deg, #ff4b1f 0%, #ff9068 100%)",
+        "tagColor": "#ff9068",
+        "borderSubtle": "#35241c",
+        "highlights": {
+          "yellow": "rgba(255, 196, 61, 0.4)",
+          "cyan": "rgba(84, 216, 255, 0.35)",
+          "green": "rgba(78, 222, 128, 0.35)",
+          "purple": "rgba(192, 132, 252, 0.35)",
+          "red": "rgba(255, 75, 31, 0.45)",
+          "blue": "rgba(96, 165, 250, 0.35)"
+        }
+      },
+      "exportedAt": "2026-11-17T19:29:03.239Z"
+    },
+    {
+      "mizu_theme_version": "1.0",
+      "id": "vaporwave-dream",
+      "name": "Нова // Vaporwave Dream",
+      "isDark": true,
+      "useGradientAccent": true,
+      "useGradientHighlight": true,
+      "gradientConfig": {
+        "type": "linear",
+        "angle": 135,
+        "radialShape": "ellipse",
+        "radialPosition": "center",
+        "stops": [
+          {
+            "id": "1",
+            "color": "#ff71ce",
+            "position": 0
+          },
+          {
+            "id": "2",
+            "color": "#01cdfe",
+            "position": 100
+          }
+        ]
+      },
+      "colors": {
+        "bgPrimary": "#1a102f",
+        "bgSecondary": "#241740",
+        "bgElevated": "#312056",
+        "bgHover": "#402c6d",
+        "textNormal": "#fff0f9",
+        "textMuted": "#c5a3d9",
+        "textFaint": "#785694",
+        "accent": "#ff71ce",
+        "accentGradient": "linear-gradient(135deg, #ff71ce 0%, #01cdfe 100%)",
+        "tagColor": "#05ffa1",
+        "borderSubtle": "#3b2866",
+        "highlights": {
+          "yellow": "rgba(255, 251, 150, 0.4)",
+          "cyan": "rgba(1, 205, 254, 0.4)",
+          "green": "rgba(5, 255, 161, 0.4)",
+          "purple": "rgba(185, 103, 255, 0.4)",
+          "red": "rgba(255, 113, 206, 0.4)",
+          "blue": "rgba(1, 205, 254, 0.4)"
+        }
+      },
+      "exportedAt": "2026-11-17T19:29:03.246Z"
+    },
+    {
+      "mizu_theme_version": "1.0",
+      "id": "vintage-sepia",
+      "name": "Артур // Vintage Sepia",
+      "isDark": false,
+      "useGradientAccent": true,
+      "useGradientHighlight": false,
+      "gradientConfig": {
+        "type": "linear",
+        "angle": 135,
+        "radialShape": "ellipse",
+        "radialPosition": "center",
+        "stops": [
+          {
+            "id": "1",
+            "color": "#8d6e63",
+            "position": 0
+          },
+          {
+            "id": "2",
+            "color": "#6d4c41",
+            "position": 100
+          }
+        ]
+      },
+      "colors": {
+        "bgPrimary": "#f7f3ec",
+        "bgSecondary": "#eee7db",
+        "bgElevated": "#fffdf9",
+        "bgHover": "#e0d6c4",
+        "textNormal": "#3e2723",
+        "textMuted": "#6d4c41",
+        "textFaint": "#9e8179",
+        "accent": "#8d6e63",
+        "accentGradient": "linear-gradient(135deg, #8d6e63 0%, #6d4c41 100%)",
+        "tagColor": "#d87d4a",
+        "borderSubtle": "#ded4c3",
+        "highlights": {
+          "yellow": "rgba(230, 180, 90, 0.4)",
+          "cyan": "rgba(140, 190, 185, 0.35)",
+          "green": "rgba(150, 180, 140, 0.35)",
+          "purple": "rgba(175, 145, 170, 0.35)",
+          "red": "rgba(210, 105, 90, 0.35)",
+          "blue": "rgba(130, 160, 190, 0.35)"
+        }
+      },
+      "exportedAt": "2026-11-17T19:29:03.245Z"
+    }
+  ],
+  "exportedAt": "2026-11-17T19:36:53.712Z"
+}

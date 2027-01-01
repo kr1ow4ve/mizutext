@@ -1,0 +1,47 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "catppuccin-mocha",
+  "name": "Тоби // Catppuccin Mocha",
+  "isDark": true,
+  "useGradientAccent": true,
+  "useGradientHighlight": false,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 135,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#cba6f7",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#f38ba8",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#1e1e2e",
+    "bgSecondary": "#181825",
+    "bgElevated": "#313244",
+    "bgHover": "#45475a",
+    "textNormal": "#cdd6f4",
+    "textMuted": "#a6adc8",
+    "textFaint": "#6c7086",
+    "accent": "#cba6f7",
+    "accentGradient": "linear-gradient(135deg, #cba6f7 0%, #f38ba8 100%)",
+    "tagColor": "#f9e2af",
+    "borderSubtle": "#313244",
+    "highlights": {
+      "yellow": "rgba(249, 226, 175, 0.35)",
+      "cyan": "rgba(137, 220, 235, 0.35)",
+      "green": "rgba(166, 227, 161, 0.35)",
+      "purple": "rgba(203, 166, 247, 0.35)",
+      "red": "rgba(243, 139, 168, 0.35)",
+      "blue": "rgba(137, 180, 250, 0.35)"
+    }
+  }
+}

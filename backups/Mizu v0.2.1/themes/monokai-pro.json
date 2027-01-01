@@ -1,0 +1,47 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "monokai-pro",
+  "name": "Феликс // Monokai Pro",
+  "isDark": true,
+  "useGradientAccent": true,
+  "useGradientHighlight": false,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 135,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#ffd866",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#ff6188",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#221f22",
+    "bgSecondary": "#19181a",
+    "bgElevated": "#2d2a2e",
+    "bgHover": "#3a363b",
+    "textNormal": "#fcfcfa",
+    "textMuted": "#939293",
+    "textFaint": "#727072",
+    "accent": "#ffd866",
+    "accentGradient": "linear-gradient(135deg, #ffd866 0%, #ff6188 100%)",
+    "tagColor": "#78dce8",
+    "borderSubtle": "#363337",
+    "highlights": {
+      "yellow": "rgba(255, 216, 102, 0.4)",
+      "cyan": "rgba(120, 220, 232, 0.35)",
+      "green": "rgba(169, 220, 118, 0.35)",
+      "purple": "rgba(171, 157, 242, 0.35)",
+      "red": "rgba(255, 97, 136, 0.4)",
+      "blue": "rgba(120, 220, 232, 0.35)"
+    }
+  }
+}

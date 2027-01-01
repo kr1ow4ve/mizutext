@@ -1,0 +1,47 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "dracula",
+  "name": "Кассиан // Dracula",
+  "isDark": true,
+  "useGradientAccent": true,
+  "useGradientHighlight": false,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 135,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#bd93f9",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#ff79c6",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#282a36",
+    "bgSecondary": "#21222c",
+    "bgElevated": "#343746",
+    "bgHover": "#44475a",
+    "textNormal": "#f8f8f2",
+    "textMuted": "#bfbfbf",
+    "textFaint": "#6272a4",
+    "accent": "#bd93f9",
+    "accentGradient": "linear-gradient(135deg, #bd93f9 0%, #ff79c6 100%)",
+    "tagColor": "#f1fa8c",
+    "borderSubtle": "#44475a",
+    "highlights": {
+      "yellow": "rgba(241, 250, 140, 0.35)",
+      "cyan": "rgba(139, 233, 253, 0.35)",
+      "green": "rgba(80, 250, 123, 0.35)",
+      "purple": "rgba(189, 147, 249, 0.35)",
+      "red": "rgba(255, 85, 85, 0.35)",
+      "blue": "rgba(139, 233, 253, 0.35)"
+    }
+  }
+}

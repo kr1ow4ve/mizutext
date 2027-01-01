@@ -1,0 +1,48 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "autumn-maple",
+  "name": "Акира // Autumn Maple",
+  "isDark": true,
+  "useGradientAccent": true,
+  "useGradientHighlight": true,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 135,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#e63946",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#f4a261",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#17110e",
+    "bgSecondary": "#211814",
+    "bgElevated": "#2d211b",
+    "bgHover": "#3e2e26",
+    "textNormal": "#faedcd",
+    "textMuted": "#d4a373",
+    "textFaint": "#78533d",
+    "accent": "#e63946",
+    "accentGradient": "linear-gradient(135deg, #e63946 0%, #f4a261 100%)",
+    "tagColor": "#e76f51",
+    "borderSubtle": "#362720",
+    "highlights": {
+      "yellow": "rgba(244, 162, 97, 0.4)",
+      "cyan": "rgba(42, 157, 143, 0.35)",
+      "green": "rgba(42, 157, 143, 0.35)",
+      "purple": "rgba(180, 120, 160, 0.35)",
+      "red": "rgba(230, 57, 70, 0.45)",
+      "blue": "rgba(69, 123, 157, 0.35)"
+    }
+  },
+  "exportedAt": "2026-11-17T19:29:03.248Z"
+}

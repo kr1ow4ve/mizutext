@@ -1,0 +1,48 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "ink-sakura",
+  "name": "Кадзу // Ink & Sakura",
+  "isDark": true,
+  "useGradientAccent": true,
+  "useGradientHighlight": true,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 135,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#f472b6",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#34d399",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#0f1016",
+    "bgSecondary": "#171924",
+    "bgElevated": "#212433",
+    "bgHover": "#2c3045",
+    "textNormal": "#edeef5",
+    "textMuted": "#9da2bd",
+    "textFaint": "#5c6280",
+    "accent": "#f472b6",
+    "tagColor": "#34d399",
+    "borderSubtle": "#282c3d",
+    "highlights": {
+      "yellow": "rgba(250, 204, 21, 0.38)",
+      "cyan": "rgba(45, 212, 191, 0.38)",
+      "green": "rgba(163, 230, 53, 0.36)",
+      "purple": "rgba(192, 132, 252, 0.38)",
+      "red": "rgba(251, 113, 133, 0.40)",
+      "blue": "rgba(56, 189, 248, 0.38)"
+    },
+    "accentGradient": "linear-gradient(135deg, #f472b6 0%, #34d399 100%)"
+  },
+  "exportedAt": "2026-11-17T20:08:06.000Z"
+}

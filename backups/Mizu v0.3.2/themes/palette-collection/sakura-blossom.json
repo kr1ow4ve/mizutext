@@ -1,0 +1,48 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "sakura-blossom",
+  "name": "Мио // Sakura Blossom",
+  "isDark": false,
+  "useGradientAccent": true,
+  "useGradientHighlight": false,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 135,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#ff758c",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#ff7eb3",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#fff8f9",
+    "bgSecondary": "#faebef",
+    "bgElevated": "#ffffff",
+    "bgHover": "#f5dde3",
+    "textNormal": "#4a2835",
+    "textMuted": "#a35d76",
+    "textFaint": "#c98ca0",
+    "accent": "#ff758c",
+    "accentGradient": "linear-gradient(135deg, #ff758c 0%, #ff7eb3 100%)",
+    "tagColor": "#d64571",
+    "borderSubtle": "#ebd0d9",
+    "highlights": {
+      "yellow": "rgba(255, 210, 130, 0.4)",
+      "cyan": "rgba(140, 215, 235, 0.35)",
+      "green": "rgba(160, 220, 180, 0.35)",
+      "purple": "rgba(220, 160, 230, 0.35)",
+      "red": "rgba(255, 117, 140, 0.4)",
+      "blue": "rgba(150, 185, 240, 0.35)"
+    }
+  },
+  "exportedAt": "2026-11-17T19:29:03.242Z"
+}

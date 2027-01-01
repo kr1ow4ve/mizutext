@@ -1,0 +1,48 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "apricot-espresso",
+  "name": "Матео // Apricot & Espresso",
+  "isDark": false,
+  "useGradientAccent": true,
+  "useGradientHighlight": true,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 120,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#f97316",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#92400e",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#f6eee3",
+    "bgSecondary": "#ecdfce",
+    "bgElevated": "#fcf7f0",
+    "bgHover": "#e0cfba",
+    "textNormal": "#291c14",
+    "textMuted": "#664f40",
+    "textFaint": "#9e8575",
+    "accent": "#ea580c",
+    "tagColor": "#92400e",
+    "borderSubtle": "#d6c3ab",
+    "highlights": {
+      "yellow": "rgba(234, 179, 8, 0.34)",
+      "cyan": "rgba(13, 148, 136, 0.32)",
+      "green": "rgba(101, 163, 13, 0.32)",
+      "purple": "rgba(147, 51, 234, 0.30)",
+      "red": "rgba(225, 29, 72, 0.32)",
+      "blue": "rgba(37, 99, 235, 0.30)"
+    },
+    "accentGradient": "linear-gradient(120deg, #f97316 0%, #92400e 100%)"
+  },
+  "exportedAt": "2026-11-17T20:08:06.000Z"
+}

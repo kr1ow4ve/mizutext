@@ -1,0 +1,48 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "basalt-yuzu",
+  "name": "Кэн // Basalt & Yuzu",
+  "isDark": true,
+  "useGradientAccent": true,
+  "useGradientHighlight": true,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 135,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#facc15",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#14b8a6",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#101214",
+    "bgSecondary": "#181c20",
+    "bgElevated": "#22272e",
+    "bgHover": "#2e353d",
+    "textNormal": "#e8ecf0",
+    "textMuted": "#9ba6b2",
+    "textFaint": "#5c6773",
+    "accent": "#facc15",
+    "tagColor": "#14b8a6",
+    "borderSubtle": "#2a3038",
+    "highlights": {
+      "yellow": "rgba(250, 204, 21, 0.38)",
+      "cyan": "rgba(45, 212, 191, 0.38)",
+      "green": "rgba(163, 230, 53, 0.36)",
+      "purple": "rgba(192, 132, 252, 0.38)",
+      "red": "rgba(251, 113, 133, 0.40)",
+      "blue": "rgba(56, 189, 248, 0.38)"
+    },
+    "accentGradient": "linear-gradient(135deg, #facc15 0%, #14b8a6 100%)"
+  },
+  "exportedAt": "2026-11-17T20:08:06.000Z"
+}

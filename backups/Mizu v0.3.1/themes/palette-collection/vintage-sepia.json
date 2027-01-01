@@ -1,0 +1,48 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "vintage-sepia",
+  "name": "Артур // Vintage Sepia",
+  "isDark": false,
+  "useGradientAccent": true,
+  "useGradientHighlight": false,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 135,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#8d6e63",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#6d4c41",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#f7f3ec",
+    "bgSecondary": "#eee7db",
+    "bgElevated": "#fffdf9",
+    "bgHover": "#e0d6c4",
+    "textNormal": "#3e2723",
+    "textMuted": "#6d4c41",
+    "textFaint": "#9e8179",
+    "accent": "#8d6e63",
+    "accentGradient": "linear-gradient(135deg, #8d6e63 0%, #6d4c41 100%)",
+    "tagColor": "#d87d4a",
+    "borderSubtle": "#ded4c3",
+    "highlights": {
+      "yellow": "rgba(230, 180, 90, 0.4)",
+      "cyan": "rgba(140, 190, 185, 0.35)",
+      "green": "rgba(150, 180, 140, 0.35)",
+      "purple": "rgba(175, 145, 170, 0.35)",
+      "red": "rgba(210, 105, 90, 0.35)",
+      "blue": "rgba(130, 160, 190, 0.35)"
+    }
+  },
+  "exportedAt": "2026-11-17T19:29:03.245Z"
+}

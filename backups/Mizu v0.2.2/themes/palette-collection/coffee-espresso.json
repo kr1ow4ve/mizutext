@@ -1,0 +1,48 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "coffee-espresso",
+  "name": "Бруно // Coffee Espresso",
+  "isDark": true,
+  "useGradientAccent": true,
+  "useGradientHighlight": false,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 135,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#d4a373",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#bc6c25",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#1a1412",
+    "bgSecondary": "#241c19",
+    "bgElevated": "#302622",
+    "bgHover": "#40332d",
+    "textNormal": "#fefae0",
+    "textMuted": "#dda15e",
+    "textFaint": "#6c4a38",
+    "accent": "#d4a373",
+    "accentGradient": "linear-gradient(135deg, #d4a373 0%, #bc6c25 100%)",
+    "tagColor": "#bc6c25",
+    "borderSubtle": "#3b2c27",
+    "highlights": {
+      "yellow": "rgba(221, 161, 94, 0.4)",
+      "cyan": "rgba(164, 195, 178, 0.35)",
+      "green": "rgba(107, 144, 128, 0.35)",
+      "purple": "rgba(199, 148, 172, 0.35)",
+      "red": "rgba(203, 109, 81, 0.4)",
+      "blue": "rgba(142, 168, 187, 0.35)"
+    }
+  },
+  "exportedAt": "2026-11-17T19:29:03.235Z"
+}

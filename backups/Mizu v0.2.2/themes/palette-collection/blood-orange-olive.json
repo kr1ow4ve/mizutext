@@ -1,0 +1,48 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "blood-orange-olive",
+  "name": "Лоренцо // Blood Orange & Olive",
+  "isDark": false,
+  "useGradientAccent": true,
+  "useGradientHighlight": true,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 130,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#dc2626",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#4d7c0f",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#f5efe2",
+    "bgSecondary": "#ebe2ce",
+    "bgElevated": "#fbf8f1",
+    "bgHover": "#dfd3b8",
+    "textNormal": "#261e18",
+    "textMuted": "#615246",
+    "textFaint": "#99887a",
+    "accent": "#dc2626",
+    "tagColor": "#4d7c0f",
+    "borderSubtle": "#d6c8ab",
+    "highlights": {
+      "yellow": "rgba(234, 179, 8, 0.34)",
+      "cyan": "rgba(13, 148, 136, 0.32)",
+      "green": "rgba(101, 163, 13, 0.32)",
+      "purple": "rgba(147, 51, 234, 0.30)",
+      "red": "rgba(225, 29, 72, 0.32)",
+      "blue": "rgba(37, 99, 235, 0.30)"
+    },
+    "accentGradient": "linear-gradient(130deg, #dc2626 0%, #4d7c0f 100%)"
+  },
+  "exportedAt": "2026-11-17T20:08:06.000Z"
+}

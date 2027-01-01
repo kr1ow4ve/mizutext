@@ -1,0 +1,48 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "midnight-oasis",
+  "name": "Тарик // Midnight Oasis",
+  "isDark": true,
+  "useGradientAccent": true,
+  "useGradientHighlight": true,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 135,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#2dd4bf",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#f59e0b",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#0d1317",
+    "bgSecondary": "#141d24",
+    "bgElevated": "#1d2933",
+    "bgHover": "#273845",
+    "textNormal": "#e6eef2",
+    "textMuted": "#97abb8",
+    "textFaint": "#586d7a",
+    "accent": "#14b8a6",
+    "tagColor": "#f59e0b",
+    "borderSubtle": "#243340",
+    "highlights": {
+      "yellow": "rgba(250, 204, 21, 0.38)",
+      "cyan": "rgba(45, 212, 191, 0.38)",
+      "green": "rgba(163, 230, 53, 0.36)",
+      "purple": "rgba(192, 132, 252, 0.38)",
+      "red": "rgba(251, 113, 133, 0.40)",
+      "blue": "rgba(56, 189, 248, 0.38)"
+    },
+    "accentGradient": "linear-gradient(135deg, #2dd4bf 0%, #f59e0b 100%)"
+  },
+  "exportedAt": "2026-11-17T20:08:06.000Z"
+}

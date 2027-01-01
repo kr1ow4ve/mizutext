@@ -1,0 +1,47 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "solarized-dark",
+  "name": "Орфей // Solarized Dark",
+  "isDark": true,
+  "useGradientAccent": true,
+  "useGradientHighlight": false,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 135,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#268bd2",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#2aa198",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#002b36",
+    "bgSecondary": "#073642",
+    "bgElevated": "#0a4352",
+    "bgHover": "#0e5263",
+    "textNormal": "#839496",
+    "textMuted": "#657b83",
+    "textFaint": "#586e75",
+    "accent": "#268bd2",
+    "accentGradient": "linear-gradient(135deg, #268bd2 0%, #2aa198 100%)",
+    "tagColor": "#b58900",
+    "borderSubtle": "#073642",
+    "highlights": {
+      "yellow": "rgba(181, 137, 0, 0.4)",
+      "cyan": "rgba(42, 161, 152, 0.35)",
+      "green": "rgba(133, 153, 0, 0.35)",
+      "purple": "rgba(108, 113, 196, 0.35)",
+      "red": "rgba(220, 50, 47, 0.35)",
+      "blue": "rgba(38, 139, 210, 0.35)"
+    }
+  }
+}

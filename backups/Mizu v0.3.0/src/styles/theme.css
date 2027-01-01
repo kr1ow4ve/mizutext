@@ -1,0 +1,1138 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================================
+   СИСТЕМА ТЕМИЗАЦИИ MIZU (Obsidian-style Design Tokens)
+   ============================================================================ */
+
+:root,
+[data-theme='dark'] {
+  --bg-primary: #161618;
+  --bg-secondary: #1e1e20;
+  --bg-elevated: #26262a;
+  --bg-hover: #2d2d32;
+
+  --text-normal: #dcddde;
+  --text-muted: #8e9297;
+  --text-faint: #5c5f66;
+
+  --accent-color: #7f6df2;
+  --accent-gradient: linear-gradient(135deg, #7f6df2 0%, #a855f7 100%);
+  --accent-hover: #9384f5;
+  --accent-soft: rgba(127, 109, 242, 0.12);
+  --tag-color: #f59e0b;
+  --quote-bg: rgba(127, 109, 242, 0.07);
+  --quote-link-bg: rgba(56, 189, 248, 0.08);
+  --quote-link-border: #38bdf8;
+
+  --border-subtle: #2e2e32;
+
+  --hl-yellow: rgba(250, 204, 21, 0.35);
+  --hl-cyan: rgba(34, 211, 238, 0.35);
+  --hl-green: rgba(74, 222, 128, 0.35);
+  --hl-purple: rgba(192, 132, 252, 0.35);
+  --hl-red: rgba(248, 113, 113, 0.35);
+  --hl-blue: rgba(96, 165, 250, 0.35);
+
+  --font-interface: 'Golos Text', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-editor: 'Golos Text', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', Consolas, Menlo, monospace;
+
+  --editor-max-width: 740px;
+  --editor-font-size: 16px;
+  --editor-line-height: 1.68;
+}
+
+[data-theme='light'] {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f6f7f9;
+  --bg-elevated: #ffffff;
+  --bg-hover: #eaecef;
+
+  --text-normal: #1f2328;
+  --text-muted: #656d76;
+  --text-faint: #8c959f;
+
+  --accent-color: #635bff;
+  --accent-gradient: linear-gradient(135deg, #635bff 0%, #ec4899 100%);
+  --accent-hover: #5249e0;
+  --accent-soft: rgba(99, 91, 255, 0.1);
+  --tag-color: #d97706;
+  --quote-bg: rgba(99, 91, 255, 0.06);
+  --quote-link-bg: rgba(2, 132, 199, 0.08);
+  --quote-link-border: #0284c7;
+
+  --border-subtle: #e1e4e8;
+
+  --hl-yellow: rgba(250, 204, 21, 0.4);
+  --hl-cyan: rgba(6, 182, 212, 0.35);
+  --hl-green: rgba(34, 197, 94, 0.35);
+  --hl-purple: rgba(168, 85, 247, 0.35);
+  --hl-red: rgba(239, 68, 68, 0.35);
+  --hl-blue: rgba(59, 130, 246, 0.35);
+}
+
+/* Скрытие системного ползунка */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Тонкие аккуратные скроллбары */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-subtle);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-faint);
+}
+
+/* Базовые стили для Headless Tiptap редактора */
+.ProseMirror {
+  outline: none;
+  font-family: var(--font-editor);
+  font-size: var(--editor-font-size);
+  line-height: var(--editor-line-height);
+  color: var(--text-normal);
+  min-height: 70vh;
+  letter-spacing: -0.01em;
+  font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+}
+
+/* Оптимизация производительности больших заметок (CSS content-visibility) */
+.ProseMirror > p,
+.ProseMirror > h1,
+.ProseMirror > h2,
+.ProseMirror > h3,
+.ProseMirror > h4,
+.ProseMirror > h5,
+.ProseMirror > h6,
+.ProseMirror > blockquote,
+.ProseMirror > .mizu-table,
+.ProseMirror > table,
+.ProseMirror > .tableWrapper,
+.ProseMirror > ul,
+.ProseMirror > ol,
+.ProseMirror > .mizu-code-block,
+.ProseMirror > pre,
+.tiptap > p,
+.tiptap > h1,
+.tiptap > h2,
+.tiptap > h3,
+.tiptap > h4,
+.tiptap > h5,
+.tiptap > h6,
+.tiptap > blockquote,
+.tiptap > .mizu-table,
+.tiptap > table,
+.tiptap > .tableWrapper,
+.tiptap > ul,
+.tiptap > ol,
+.tiptap > .mizu-code-block,
+.tiptap > pre {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 32px;
+}
+
+/* Исключение для элементов с фокусом: курсор и динамические маркеры рендерятся без задержек и артефактов */
+.ProseMirror > *:focus-within,
+.tiptap > *:focus-within,
+.ProseMirror > *.has-focus,
+.tiptap > *.has-focus {
+  content-visibility: visible;
+}
+
+.ProseMirror h1 {
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.02em;
+}
+
+.ProseMirror h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.015em;
+}
+
+.ProseMirror h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-top: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.ProseMirror p {
+  margin-bottom: 0.75rem;
+}
+
+.ProseMirror ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.ProseMirror ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+/* ============================================================================
+   ГАЛОЧКИ / ЧЕКБОКСЫ (- [ ] текст и - [x] текст)
+   ============================================================================ */
+.ProseMirror ul[data-type='taskList'] {
+  list-style: none;
+  padding-left: 0.15rem;
+  margin-bottom: 0.75rem;
+}
+
+.ProseMirror ul[data-type='taskList'] li {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 0.4rem;
+}
+
+.ProseMirror ul[data-type='taskList'] li > label {
+  margin-top: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  cursor: pointer;
+}
+
+.ProseMirror ul[data-type='taskList'] li > label input[type='checkbox'] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 1.05rem;
+  height: 1.05rem;
+  border: 1.5px solid var(--border-subtle);
+  border-radius: 0.3rem;
+  background-color: var(--bg-primary);
+  cursor: pointer;
+  display: inline-grid;
+  place-content: center;
+  transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+  vertical-align: middle;
+}
+
+.ProseMirror ul[data-type='taskList'] li > label input[type='checkbox']:hover {
+  border-color: var(--accent-color);
+  background-color: var(--accent-soft);
+}
+
+.ProseMirror ul[data-type='taskList'] li > label input[type='checkbox']:checked {
+  background-color: var(--accent-color);
+  border-color: var(--accent-color);
+}
+
+.ProseMirror ul[data-type='taskList'] li > label input[type='checkbox']:checked::before {
+  content: '';
+  width: 0.45rem;
+  height: 0.25rem;
+  border-left: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  transform: rotate(-45deg) translate(0.5px, -0.5px);
+}
+
+.ProseMirror ul[data-type='taskList'] li[data-checked='true'] > div {
+  text-decoration: line-through;
+  opacity: 0.65;
+  transition: opacity 0.2s ease;
+}
+
+.ProseMirror ul[data-type='taskList'] li > div {
+  flex: 1;
+}
+
+.ProseMirror ul[data-type='taskList'] li > div > p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Зачеркнутый текст */
+.ProseMirror s,
+.ProseMirror del,
+.mizu-strike {
+  text-decoration: line-through;
+  opacity: 0.75;
+}
+
+/* Подчеркнутый текст */
+.ProseMirror u,
+.mizu-underline {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1.5px;
+}
+
+/* Комментарии %%текст%% */
+.mizu-comment {
+  color: var(--text-faint) !important;
+  font-style: italic;
+  opacity: 0.6;
+  font-size: 0.94em;
+  padding: 0 0.15rem;
+  background-color: color-mix(in srgb, var(--text-faint) 8%, transparent);
+  border-radius: 0.25rem;
+  user-select: text;
+}
+
+/* Подсветка маркером */
+.mizu-highlight {
+  padding: 0.12rem 0.3rem;
+  border-radius: 0.25rem;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.mizu-highlight-yellow {
+  background-color: var(--hl-yellow);
+}
+
+.mizu-highlight-cyan {
+  background-color: var(--hl-cyan);
+}
+
+.mizu-highlight-green {
+  background-color: var(--hl-green);
+}
+
+.mizu-highlight-purple {
+  background-color: var(--hl-purple);
+}
+
+.mizu-highlight-red {
+  background-color: var(--hl-red);
+}
+
+.mizu-highlight-blue {
+  background-color: var(--hl-blue);
+}
+
+/* Градиентный маркер (по умолчанию при data-gradient-highlight='true' или по тегу ==/grad/текст==) */
+.mizu-highlight-grad,
+[data-gradient-highlight='true'] .mizu-highlight-yellow,
+[data-gradient-highlight='true'] .mizu-highlight-default {
+  background: var(--accent-gradient) !important;
+  color: #ffffff !important;
+  font-weight: 500 !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+  padding: 0.12rem 0.35rem;
+  border-radius: 0.28rem;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+/* Акцентное выделение для #тегов */
+.mizu-hashtag {
+  color: var(--tag-color);
+  background-color: color-mix(in srgb, var(--tag-color) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--tag-color) 25%, transparent);
+  padding: 0.08rem 0.35rem;
+  border-radius: 0.3rem;
+  font-weight: 500;
+  font-size: 0.9em;
+  letter-spacing: -0.01em;
+  display: inline-block;
+  margin: 0 0.1rem;
+}
+
+/* Простые цитаты */
+.ProseMirror blockquote {
+  border-left: 3.5px solid var(--accent-color);
+  background-color: var(--quote-bg);
+  padding: 0.6rem 1rem;
+  margin: 0.85rem 0;
+  border-radius: 0 0.5rem 0.5rem 0;
+  color: var(--text-normal);
+}
+
+.ProseMirror blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+/* Внутренние ссылки */
+.mizu-wikilink {
+  color: var(--accent-color);
+  background-color: var(--accent-soft);
+  padding: 0.1rem 0.4rem;
+  border-radius: 0.3rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.15s ease;
+  border-bottom: 1px dashed var(--accent-color);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.mizu-wikilink:hover {
+  color: var(--accent-hover);
+  background-color: color-mix(in srgb, var(--accent-color) 22%, transparent);
+  border-bottom-style: solid;
+}
+
+/* Цитаты из ссылок */
+.mizu-quote-link-wrapper {
+  display: inline-flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  background-color: var(--quote-link-bg);
+  border-left: 3.5px solid var(--quote-link-border);
+  padding: 0.25rem 0.65rem;
+  margin: 0.25rem 0;
+  border-radius: 0 0.4rem 0.4rem 0;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.mizu-quote-link-wrapper:hover {
+  background-color: color-mix(in srgb, var(--quote-link-border) 18%, transparent);
+}
+
+.mizu-quote-text {
+  font-style: italic;
+  color: var(--text-normal);
+}
+
+.mizu-quote-badge {
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 600;
+  color: var(--quote-link-border);
+  background: color-mix(in srgb, var(--quote-link-border) 15%, transparent);
+  border: 1px solid color-mix(in srgb, var(--quote-link-border) 35%, transparent);
+  padding: 0.05rem 0.35rem;
+  border-radius: 0.25rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+/* Математические формулы KaTeX */
+.mizu-math-inline {
+  display: inline-block;
+  padding: 0.05rem 0.25rem;
+  margin: 0 0.1rem;
+  font-size: 1em;
+  vertical-align: middle;
+}
+
+.mizu-math-block {
+  display: block;
+  text-align: center;
+  padding: 0.2rem 0.5rem;
+  margin: 0.25rem 0;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.4rem;
+  overflow-x: auto;
+}
+
+.mizu-math-block .katex-display {
+  margin: 0.15rem 0 !important;
+}
+
+.mizu-math-fallback {
+  font-family: var(--font-mono);
+  background-color: var(--bg-elevated);
+  padding: 0.15rem 0.4rem;
+  border-radius: 0.3rem;
+  font-size: 0.88em;
+  color: var(--accent-color);
+}
+
+/* Код */
+.ProseMirror code {
+  font-family: var(--font-mono);
+  background-color: var(--bg-elevated);
+  padding: 0.15rem 0.35rem;
+  border-radius: 0.25rem;
+  font-size: 0.9em;
+}
+
+.ProseMirror pre {
+  font-family: var(--font-mono);
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  margin-bottom: 1rem;
+}
+
+/* ============================================================================
+   ГРАДИЕНТНЫЕ СТИЛИ
+   ============================================================================ */
+[data-gradient='true'] .btn-gradient {
+  background: var(--accent-gradient) !important;
+  color: #ffffff !important;
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--accent-color) 35%, transparent);
+}
+
+[data-gradient='true'] .gradient-pill {
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Плавные анимации */
+.panel-transition {
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+              opacity 0.2s ease-in-out,
+              width 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.folder-chevron {
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.folder-collapse-enter {
+  animation: folderExpand 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes folderExpand {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dropdown-anim {
+  animation: dropdownFade 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes dropdownFade {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ============================================================================
+   ТАБЛИЦЫ В СТИЛЕ OBSIDIAN (Obsidian Tables)
+   ============================================================================ */
+.ProseMirror table {
+  border-collapse: collapse;
+  table-layout: fixed;
+  width: 100%;
+  margin: 1.25rem 0;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  border: 1px solid var(--border-subtle);
+  font-size: 0.94em;
+}
+
+.ProseMirror table th,
+.ProseMirror table td {
+  min-width: 80px;
+  border: 1px solid var(--border-subtle);
+  padding: 0.5rem 0.75rem;
+  vertical-align: top;
+  box-sizing: border-box;
+  position: relative;
+  transition: background-color 0.15s ease;
+}
+
+.ProseMirror table th {
+  font-weight: 600;
+  text-align: left;
+  background-color: var(--bg-secondary);
+  color: var(--text-normal);
+  border-bottom: 2px solid var(--border-subtle);
+}
+
+.ProseMirror table td {
+  background-color: var(--bg-primary);
+  color: var(--text-normal);
+}
+
+.ProseMirror table tr:hover td {
+  background-color: color-mix(in srgb, var(--bg-hover) 40%, var(--bg-primary));
+}
+
+.ProseMirror .selectedCell:after {
+  z-index: 2;
+  position: absolute;
+  content: "";
+  left: 0; right: 0; top: 0; bottom: 0;
+  background: var(--accent-soft);
+  pointer-events: none;
+}
+
+.ProseMirror .column-resize-handle {
+  position: absolute;
+  right: -2px;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background-color: var(--accent-color);
+  pointer-events: none;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+  max-width: 100%;
+  margin: 1rem 0;
+  border-radius: 0.5rem;
+}
+
+/* ============================================================================
+   РЕЖИМЫ РЕДАКТИРОВАНИЯ И МЕТКИ В СТИЛЕ OBSIDIAN LIVE PREVIEW
+   ============================================================================ */
+
+/* Скрытие служебных токенов в режиме Чтения и неактивных токенов в Динамическом режиме */
+.mizu-flag-hidden {
+  font-size: 0 !important;
+  line-height: 0 !important;
+  letter-spacing: 0 !important;
+  color: transparent !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  user-select: none;
+}
+
+/* Отображение служебных токенов при активном курсоре или в режиме редактирования */
+.mizu-flag-syntax {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  opacity: 0.65;
+  color: var(--accent-color);
+  font-weight: 500;
+}
+
+/* Метка заголовка (#, ##, ###) при активном курсоре в строке заголовка */
+.mizu-heading-syntax-active {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  color: var(--accent-color);
+  opacity: 0.8;
+  margin-right: 0.2rem;
+  user-select: none;
+}
+
+/* Ненавязчивый бейдж уровня заголовка (H1, H2, H3) в динамическом просмотре при неактивном курсоре */
+.mizu-heading-badge-subtle {
+  font-family: var(--font-mono);
+  font-size: 0.65em;
+  font-weight: 600;
+  vertical-align: middle;
+  padding: 0.05rem 0.25rem;
+  margin-right: 0.35rem;
+  border-radius: 0.25rem;
+  color: var(--text-faint);
+  background: color-mix(in srgb, var(--text-faint) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--text-faint) 20%, transparent);
+  opacity: 0.65;
+  user-select: none;
+  transition: opacity 0.15s ease;
+}
+
+.ProseMirror h1:hover .mizu-heading-badge-subtle,
+.ProseMirror h2:hover .mizu-heading-badge-subtle,
+.ProseMirror h3:hover .mizu-heading-badge-subtle {
+  opacity: 1;
+  color: var(--accent-color);
+  border-color: var(--accent-color);
+}
+
+/* Метка цитаты (>) при активном курсоре */
+.mizu-quote-syntax-active {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: var(--accent-color);
+  opacity: 0.85;
+  margin-right: 0.3rem;
+  user-select: none;
+}
+
+/* Метка курсива (*) и жирного (**) */
+.mizu-mark-syntax {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  color: var(--accent-color);
+  opacity: 0.7;
+  user-select: none;
+}
+
+
+/* ============================================================================
+   ПОДСВЕТКА СИНТАКСИСА (Highlight.js Code Themes)
+   ============================================================================ */
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-built_in,
+.hljs-name,
+.hljs-tag {
+  color: #c678dd;
+  font-weight: 600;
+}
+
+.hljs-string,
+.hljs-title,
+.hljs-section,
+.hljs-attribute,
+.hljs-literal,
+.hljs-template-tag,
+.hljs-template-variable,
+.hljs-type,
+.hljs-addition {
+  color: #98c379;
+}
+
+.hljs-comment,
+.hljs-quote,
+.hljs-deletion,
+.hljs-meta {
+  color: #7f848e;
+  font-style: italic;
+}
+
+.hljs-number,
+.hljs-regexp,
+.hljs-link {
+  color: #d19a66;
+}
+
+.hljs-variable,
+.hljs-attr,
+.hljs-params {
+  color: #e06c75;
+}
+
+.hljs-function,
+.hljs-symbol,
+.hljs-bullet {
+  color: #61afef;
+}
+
+/* ============================================================================
+   ДИАГРАММЫ MERMAID
+   ============================================================================ */
+.mizu-mermaid-svg-container {
+  max-width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.15s ease;
+}
+
+.mizu-mermaid-svg-container:hover {
+  opacity: 0.95;
+}
+
+.mizu-mermaid-svg-container svg {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}
+
+/* ============================================================================
+   ПРЕДПРОСМОТР СТОРОННИХ ССЫЛОК (/p/)
+   ============================================================================ */
+.mizu-link-preview-card {
+  display: flex;
+  flex-direction: column;
+  margin: 0.65rem 0;
+  padding: 0.75rem 0.95rem;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.85rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.mizu-link-preview-card:hover {
+  border-color: color-mix(in srgb, var(--accent-color) 45%, var(--border-subtle));
+}
+
+.mizu-preview-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.mizu-preview-favicon {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.mizu-preview-title-wrap {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1 1 160px;
+  overflow: hidden;
+}
+
+.mizu-preview-title {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-normal);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+.mizu-preview-domain {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mizu-preview-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+.mizu-preview-btn {
+  font-size: 0.74rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 0.4rem;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-muted);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.mizu-preview-btn:hover,
+.mizu-preview-btn.active {
+  background-color: var(--accent-color);
+  color: #ffffff;
+  border-color: var(--accent-color);
+}
+
+.mizu-preview-open-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  font-size: 0.74rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 0.4rem;
+  background-color: var(--bg-hover);
+  color: var(--text-normal);
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+
+.mizu-preview-open-btn:hover {
+  background-color: var(--bg-elevated);
+  color: var(--accent-color);
+}
+
+.mizu-preview-iframe-wrapper {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.mizu-preview-iframe {
+  width: 100%;
+  height: 400px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.5rem;
+  background-color: #ffffff;
+}
+
+.mizu-preview-iframe-video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: none;
+  border-radius: 0.5rem;
+}
+
+.mizu-preview-disclaimer {
+  margin-top: 0.4rem;
+  font-size: 0.7rem;
+  color: var(--text-faint);
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.mizu-preview-disclaimer a {
+  color: var(--accent-color);
+}
+
+/* ============================================================================
+   МУЛЬТИМЕДИА (Изображения, Аудио, Видео)
+   ============================================================================ */
+.mizu-media-card {
+  margin: 1rem 0;
+  border-radius: 0.75rem;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-secondary);
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.mizu-media-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.45rem 0.75rem;
+  background-color: var(--bg-primary);
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 0.75rem;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.mizu-media-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+  color: var(--text-normal);
+  font-weight: 500;
+  flex: 1 1 160px;
+  overflow: hidden;
+}
+
+.mizu-media-title {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-normal);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+.mizu-media-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+.mizu-media-btn {
+  font-size: 0.72rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 0.35rem;
+  background-color: var(--bg-hover);
+  color: var(--text-normal);
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid transparent;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.mizu-media-btn:hover {
+  background-color: var(--bg-elevated);
+  color: var(--accent-color);
+}
+
+.mizu-media-btn-danger:hover {
+  background-color: rgba(239, 68, 68, 0.15);
+  color: #ef4444;
+  border-color: rgba(239, 68, 68, 0.3);
+}
+
+/* ============================================================================
+   АДАПТИВНОЕ ОТОБРАЖЕНИЕ МЕДИА И ПРЕДПРОСМОТРА НА МОБИЛЬНЫХ УСТРОЙСТВАХ (< 600px)
+   ============================================================================ */
+@media (max-width: 600px) {
+  .mizu-preview-header,
+  .mizu-media-header {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0.5rem 0.65rem;
+    gap: 0.45rem;
+  }
+
+  .mizu-preview-title-wrap,
+  .mizu-media-title-wrap {
+    width: 100%;
+    flex: none;
+    overflow: hidden;
+  }
+
+  .mizu-preview-title,
+  .mizu-media-title {
+    font-size: 0.8rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: block;
+    max-width: 100%;
+  }
+
+  .mizu-preview-actions,
+  .mizu-media-actions {
+    width: 100%;
+    justify-content: flex-end;
+    gap: 0.3rem;
+    padding-top: 0.35rem;
+    border-top: 1px solid var(--border-subtle);
+    margin-left: 0;
+    flex-wrap: wrap;
+  }
+
+  .mizu-preview-btn,
+  .mizu-preview-open-btn,
+  .mizu-media-btn {
+    font-size: 0.68rem;
+    padding: 0.2rem 0.45rem;
+  }
+}
+
+.mizu-media-body {
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-secondary);
+}
+
+.mizu-media-audio {
+  width: 100%;
+  max-width: 520px;
+  margin: 0.35rem 0;
+  border-radius: 0.5rem;
+  outline: none;
+}
+
+.mizu-media-video {
+  width: 100%;
+  max-width: 680px;
+  border-radius: 0.6rem;
+  margin: 0.35rem 0;
+  border: 1px solid var(--border-subtle);
+  background-color: #000000;
+  outline: none;
+}
+
+.ProseMirror img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.6rem;
+  margin: 0.85rem 0;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  cursor: zoom-in;
+  transition: transform 0.2s ease;
+}
+
+.ProseMirror img:hover {
+  transform: scale(1.008);
+}
+
+/* ============================================================================
+   ПРОЗРАЧНОСТЬ И ЖИДКОЕ СТЕКЛО (GLASSMORPHISM & FROST)
+   ============================================================================ */
+
+/* 1. Базовые полупрозрачные панели при наличии фонового изображения */
+.mizu-app-container:has(.mizu-custom-bg) aside,
+.mizu-app-container:has(.mizu-custom-bg) header,
+.mizu-app-container:has(.mizu-custom-bg) .mizu-tabs-bar,
+.mizu-app-container:has(.mizu-custom-bg) .mizu-editor-area {
+  background-color: var(--bg-secondary-translucent);
+}
+
+.mizu-app-container:has(.mizu-custom-bg) main {
+  background-color: var(--bg-primary-translucent);
+}
+
+/* 2. РЕЖИМ ЖИДКОГО СТЕКЛА (FROST С OPACITY ~1% ДЛЯ ЗАДНИКОВ, БЕЗ ЗАТЕМНЕНИЯ) */
+html[data-glassmorphism='true'] aside,
+html[data-glassmorphism='true'] header,
+html[data-glassmorphism='true'] .mizu-tabs-bar,
+html[data-glassmorphism='true'] .mizu-glass-panel,
+html[data-glassmorphism='true'] main,
+html[data-glassmorphism='true'] .mizu-editor-area,
+html[data-glassmorphism='true'] nav.bg-bg-secondary {
+  background-color: rgba(255, 255, 255, 0.01) !important;
+  backdrop-filter: blur(20px) saturate(160%) !important;
+  -webkit-backdrop-filter: blur(20px) saturate(160%) !important;
+}
+
+html[data-theme='dark'][data-glassmorphism='true'] aside,
+html[data-theme='dark'][data-glassmorphism='true'] header,
+html[data-theme='dark'][data-glassmorphism='true'] .mizu-tabs-bar,
+html[data-theme='dark'][data-glassmorphism='true'] main,
+html[data-theme='dark'][data-glassmorphism='true'] .mizu-editor-area {
+  background-color: rgba(0, 0, 0, 0.01) !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+html[data-theme='light'][data-glassmorphism='true'] aside,
+html[data-theme='light'][data-glassmorphism='true'] header,
+html[data-theme='light'][data-glassmorphism='true'] .mizu-tabs-bar,
+html[data-theme='light'][data-glassmorphism='true'] main,
+html[data-theme='light'][data-glassmorphism='true'] .mizu-editor-area {
+  background-color: rgba(255, 255, 255, 0.01) !important;
+  border-color: rgba(255, 255, 255, 0.25) !important;
+}
+
+/* Убираем непрозрачные цветные фоны у всех вложенных элементов меню и сайдбара */
+html[data-glassmorphism='true'] aside *,
+html[data-glassmorphism='true'] header * {
+  --tw-bg-opacity: 1;
+}
+
+html[data-glassmorphism='true'] aside .bg-bg-secondary,
+html[data-glassmorphism='true'] aside .bg-bg-primary,
+html[data-glassmorphism='true'] aside .bg-bg-elevated,
+html[data-glassmorphism='true'] aside .bg-bg-secondary\/95,
+html[data-glassmorphism='true'] header .bg-bg-secondary,
+html[data-glassmorphism='true'] header .bg-bg-elevated {
+  background-color: rgba(255, 255, 255, 0.01) !important;
+}
+
+/* Hover-эффекты на кнопках через деликатный прозрачный слой */
+html[data-theme='light'][data-glassmorphism='true'] aside .hover\:bg-bg-hover:hover,
+html[data-theme='light'][data-glassmorphism='true'] header .hover\:bg-bg-hover:hover {
+  background-color: rgba(255, 255, 255, 0.25) !important;
+}
+
+html[data-theme='dark'][data-glassmorphism='true'] aside .hover\:bg-bg-hover:hover,
+html[data-theme='dark'][data-glassmorphism='true'] header .hover\:bg-bg-hover:hover {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}

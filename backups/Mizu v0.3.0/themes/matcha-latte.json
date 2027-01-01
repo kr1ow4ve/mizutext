@@ -1,0 +1,47 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "matcha-latte",
+  "name": "Юки // Матча Латте",
+  "isDark": false,
+  "useGradientAccent": true,
+  "useGradientHighlight": false,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 135,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#52796f",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#84a98c",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#f6f7f2",
+    "bgSecondary": "#eaece2",
+    "bgElevated": "#ffffff",
+    "bgHover": "#dfe2d4",
+    "textNormal": "#2f3e46",
+    "textMuted": "#52796f",
+    "textFaint": "#84a98c",
+    "accent": "#52796f",
+    "accentGradient": "linear-gradient(135deg, #52796f 0%, #84a98c 100%)",
+    "tagColor": "#d4a373",
+    "borderSubtle": "#d5dacf",
+    "highlights": {
+      "yellow": "rgba(224, 186, 126, 0.4)",
+      "cyan": "rgba(132, 169, 140, 0.35)",
+      "green": "rgba(82, 121, 111, 0.35)",
+      "purple": "rgba(180, 150, 190, 0.35)",
+      "red": "rgba(214, 120, 120, 0.35)",
+      "blue": "rgba(120, 160, 190, 0.35)"
+    }
+  }
+}

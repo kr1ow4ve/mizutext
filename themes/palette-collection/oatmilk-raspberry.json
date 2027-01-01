@@ -1,0 +1,48 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "oatmilk-raspberry",
+  "name": "Оливия // Oatmilk & Raspberry",
+  "isDark": false,
+  "useGradientAccent": true,
+  "useGradientHighlight": true,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 125,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#db2777",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#15803d",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#f2ece1",
+    "bgSecondary": "#e6ddd0",
+    "bgElevated": "#faf7f0",
+    "bgHover": "#dad0bf",
+    "textNormal": "#241c1e",
+    "textMuted": "#5e4e52",
+    "textFaint": "#96858a",
+    "accent": "#be185d",
+    "tagColor": "#15803d",
+    "borderSubtle": "#d1c4b2",
+    "highlights": {
+      "yellow": "rgba(234, 179, 8, 0.34)",
+      "cyan": "rgba(13, 148, 136, 0.32)",
+      "green": "rgba(101, 163, 13, 0.32)",
+      "purple": "rgba(147, 51, 234, 0.30)",
+      "red": "rgba(225, 29, 72, 0.32)",
+      "blue": "rgba(37, 99, 235, 0.30)"
+    },
+    "accentGradient": "linear-gradient(125deg, #db2777 0%, #15803d 100%)"
+  },
+  "exportedAt": "2026-11-17T20:08:06.000Z"
+}

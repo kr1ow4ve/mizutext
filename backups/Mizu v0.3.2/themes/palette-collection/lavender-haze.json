@@ -1,0 +1,48 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "lavender-haze",
+  "name": "Виола // Lavender Haze",
+  "isDark": true,
+  "useGradientAccent": true,
+  "useGradientHighlight": true,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 135,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#b8a9c9",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#967adc",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#181622",
+    "bgSecondary": "#211e30",
+    "bgElevated": "#2b273d",
+    "bgHover": "#383350",
+    "textNormal": "#e8e4f3",
+    "textMuted": "#a8a0c2",
+    "textFaint": "#655e80",
+    "accent": "#967adc",
+    "accentGradient": "linear-gradient(135deg, #b8a9c9 0%, #967adc 100%)",
+    "tagColor": "#d6a2e8",
+    "borderSubtle": "#322d47",
+    "highlights": {
+      "yellow": "rgba(255, 230, 109, 0.35)",
+      "cyan": "rgba(130, 204, 221, 0.35)",
+      "green": "rgba(120, 224, 143, 0.35)",
+      "purple": "rgba(150, 122, 220, 0.4)",
+      "red": "rgba(235, 94, 85, 0.35)",
+      "blue": "rgba(110, 142, 251, 0.35)"
+    }
+  },
+  "exportedAt": "2026-11-17T19:29:03.237Z"
+}

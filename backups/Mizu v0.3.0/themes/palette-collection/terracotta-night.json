@@ -1,0 +1,48 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "terracotta-night",
+  "name": "Данте // Terracotta Night",
+  "isDark": true,
+  "useGradientAccent": true,
+  "useGradientHighlight": true,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 135,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#f97316",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#2dd4bf",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#16100e",
+    "bgSecondary": "#211815",
+    "bgElevated": "#2e211d",
+    "bgHover": "#3d2d28",
+    "textNormal": "#f0e6e1",
+    "textMuted": "#b09e96",
+    "textFaint": "#705e56",
+    "accent": "#f97316",
+    "tagColor": "#2dd4bf",
+    "borderSubtle": "#382823",
+    "highlights": {
+      "yellow": "rgba(250, 204, 21, 0.38)",
+      "cyan": "rgba(45, 212, 191, 0.38)",
+      "green": "rgba(163, 230, 53, 0.36)",
+      "purple": "rgba(192, 132, 252, 0.38)",
+      "red": "rgba(251, 113, 133, 0.40)",
+      "blue": "rgba(56, 189, 248, 0.38)"
+    },
+    "accentGradient": "linear-gradient(135deg, #f97316 0%, #2dd4bf 100%)"
+  },
+  "exportedAt": "2026-11-17T20:08:06.000Z"
+}

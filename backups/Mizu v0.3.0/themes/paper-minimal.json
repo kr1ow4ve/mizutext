@@ -1,0 +1,47 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "paper-minimal",
+  "name": "Аврора // Paper Minimal",
+  "isDark": false,
+  "useGradientAccent": false,
+  "useGradientHighlight": false,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 135,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#475569",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#1e293b",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#fdfbf7",
+    "bgSecondary": "#f4efe6",
+    "bgElevated": "#ffffff",
+    "bgHover": "#e8e1d5",
+    "textNormal": "#292524",
+    "textMuted": "#78716c",
+    "textFaint": "#a8a29e",
+    "accent": "#44403c",
+    "accentGradient": "linear-gradient(135deg, #44403c 0%, #1c1917 100%)",
+    "tagColor": "#b45309",
+    "borderSubtle": "#e7e2d7",
+    "highlights": {
+      "yellow": "rgba(251, 191, 36, 0.4)",
+      "cyan": "rgba(56, 189, 248, 0.35)",
+      "green": "rgba(74, 222, 128, 0.35)",
+      "purple": "rgba(192, 132, 252, 0.35)",
+      "red": "rgba(248, 113, 113, 0.35)",
+      "blue": "rgba(96, 165, 250, 0.35)"
+    }
+  }
+}

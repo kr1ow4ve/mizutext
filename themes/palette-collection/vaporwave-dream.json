@@ -1,0 +1,48 @@
+{
+  "mizu_theme_version": "1.0",
+  "id": "vaporwave-dream",
+  "name": "Нова // Vaporwave Dream",
+  "isDark": true,
+  "useGradientAccent": true,
+  "useGradientHighlight": true,
+  "gradientConfig": {
+    "type": "linear",
+    "angle": 135,
+    "radialShape": "ellipse",
+    "radialPosition": "center",
+    "stops": [
+      {
+        "id": "1",
+        "color": "#ff71ce",
+        "position": 0
+      },
+      {
+        "id": "2",
+        "color": "#01cdfe",
+        "position": 100
+      }
+    ]
+  },
+  "colors": {
+    "bgPrimary": "#1a102f",
+    "bgSecondary": "#241740",
+    "bgElevated": "#312056",
+    "bgHover": "#402c6d",
+    "textNormal": "#fff0f9",
+    "textMuted": "#c5a3d9",
+    "textFaint": "#785694",
+    "accent": "#ff71ce",
+    "accentGradient": "linear-gradient(135deg, #ff71ce 0%, #01cdfe 100%)",
+    "tagColor": "#05ffa1",
+    "borderSubtle": "#3b2866",
+    "highlights": {
+      "yellow": "rgba(255, 251, 150, 0.4)",
+      "cyan": "rgba(1, 205, 254, 0.4)",
+      "green": "rgba(5, 255, 161, 0.4)",
+      "purple": "rgba(185, 103, 255, 0.4)",
+      "red": "rgba(255, 113, 206, 0.4)",
+      "blue": "rgba(1, 205, 254, 0.4)"
+    }
+  },
+  "exportedAt": "2026-11-17T19:29:03.246Z"
+}
